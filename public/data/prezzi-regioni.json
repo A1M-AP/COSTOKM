@@ -1,147 +1,147 @@
 {
-  "riferimento": "2026-12-14",
+  "riferimento": "2026-12-15",
   "aggiornato": "2026-12-16",
   "fonte": "Elaborazione costokm.it su open data MIMIT – Osservaprezzi carburanti (rete stradale; self per benzina e gasolio, servito per GPL e metano)",
   "regioni": {
     "Abruzzo": {
-      "benzina": 1.889,
-      "diesel": 2.161,
-      "gpl": 0.839,
-      "metano": 2.15,
-      "impianti": 551
+      "benzina": 1.887,
+      "diesel": 2.156,
+      "gpl": 0.84,
+      "metano": 2.155,
+      "impianti": 549
     },
     "Basilicata": {
-      "benzina": 1.909,
-      "diesel": 2.17,
-      "gpl": 0.836,
+      "benzina": 1.907,
+      "diesel": 2.161,
+      "gpl": 0.835,
       "metano": 2.071,
-      "impianti": 216
+      "impianti": 215
     },
     "Calabria": {
-      "benzina": 1.891,
-      "diesel": 2.167,
+      "benzina": 1.887,
+      "diesel": 2.16,
       "gpl": 0.86,
       "metano": 2.21,
-      "impianti": 663
+      "impianti": 664
     },
     "Campania": {
-      "benzina": 1.88,
-      "diesel": 2.146,
+      "benzina": 1.876,
+      "diesel": 2.138,
       "gpl": 0.806,
-      "metano": 2.061,
-      "impianti": 1606
+      "metano": 2.064,
+      "impianti": 1605
     },
     "Emilia-Romagna": {
-      "benzina": 1.88,
-      "diesel": 2.158,
+      "benzina": 1.876,
+      "diesel": 2.15,
       "gpl": 0.841,
-      "metano": 2.19,
-      "impianti": 1617
+      "metano": 2.184,
+      "impianti": 1618
     },
     "Friuli-Venezia Giulia": {
-      "benzina": 1.883,
-      "diesel": 2.164,
+      "benzina": 1.882,
+      "diesel": 2.158,
       "gpl": 0.843,
-      "metano": 2.271,
+      "metano": 2.251,
       "impianti": 399
     },
     "Lazio": {
-      "benzina": 1.887,
-      "diesel": 2.155,
-      "gpl": 0.825,
-      "metano": 2.23,
+      "benzina": 1.883,
+      "diesel": 2.148,
+      "gpl": 0.824,
+      "metano": 2.234,
       "impianti": 1808
     },
     "Liguria": {
-      "benzina": 1.881,
-      "diesel": 2.154,
+      "benzina": 1.877,
+      "diesel": 2.147,
       "gpl": 0.896,
       "metano": 2.18,
       "impianti": 438
     },
     "Lombardia": {
-      "benzina": 1.872,
-      "diesel": 2.151,
+      "benzina": 1.868,
+      "diesel": 2.142,
       "gpl": 0.839,
-      "metano": 2.104,
-      "impianti": 2622
+      "metano": 2.106,
+      "impianti": 2626
     },
     "Marche": {
-      "benzina": 1.884,
-      "diesel": 2.155,
+      "benzina": 1.881,
+      "diesel": 2.15,
       "gpl": 0.869,
-      "metano": 2.168,
+      "metano": 2.165,
       "impianti": 665
     },
     "Molise": {
-      "benzina": 1.903,
-      "diesel": 2.173,
-      "gpl": 0.849,
+      "benzina": 1.902,
+      "diesel": 2.166,
+      "gpl": 0.847,
       "metano": 2.134,
       "impianti": 136
     },
     "Piemonte": {
-      "benzina": 1.877,
-      "diesel": 2.154,
+      "benzina": 1.873,
+      "diesel": 2.146,
       "gpl": 0.832,
-      "metano": 2.094,
-      "impianti": 1554
+      "metano": 2.095,
+      "impianti": 1551
     },
     "Puglia": {
-      "benzina": 1.889,
-      "diesel": 2.152,
+      "benzina": 1.886,
+      "diesel": 2.146,
       "gpl": 0.814,
-      "metano": 2.14,
+      "metano": 2.138,
       "impianti": 1359
     },
     "Sardegna": {
-      "benzina": 1.891,
-      "diesel": 2.165,
+      "benzina": 1.888,
+      "diesel": 2.157,
       "gpl": 0.897,
       "metano": null,
       "impianti": 596
     },
     "Sicilia": {
-      "benzina": 1.887,
-      "diesel": 2.157,
+      "benzina": 1.885,
+      "diesel": 2.151,
       "gpl": 0.864,
-      "metano": 2.285,
-      "impianti": 1590
+      "metano": 2.281,
+      "impianti": 1591
     },
     "Toscana": {
-      "benzina": 1.886,
-      "diesel": 2.16,
-      "gpl": 0.843,
-      "metano": 2.212,
-      "impianti": 1389
+      "benzina": 1.884,
+      "diesel": 2.151,
+      "gpl": 0.842,
+      "metano": 2.21,
+      "impianti": 1392
     },
     "Trentino-Alto Adige": {
-      "benzina": 1.887,
-      "diesel": 2.167,
-      "gpl": 0.883,
+      "benzina": 1.885,
+      "diesel": 2.159,
+      "gpl": 0.884,
       "metano": 2.25,
       "impianti": 340
     },
     "Umbria": {
-      "benzina": 1.895,
-      "diesel": 2.163,
-      "gpl": 0.857,
+      "benzina": 1.891,
+      "diesel": 2.157,
+      "gpl": 0.856,
       "metano": 2.182,
       "impianti": 402
     },
     "Valle d'Aosta": {
-      "benzina": 1.893,
-      "diesel": 2.168,
+      "benzina": 1.89,
+      "diesel": 2.162,
       "gpl": null,
       "metano": null,
       "impianti": 66
     },
     "Veneto": {
-      "benzina": 1.872,
-      "diesel": 2.15,
-      "gpl": 0.851,
-      "metano": 2.206,
-      "impianti": 1691
+      "benzina": 1.869,
+      "diesel": 2.143,
+      "gpl": 0.85,
+      "metano": 2.201,
+      "impianti": 1690
     }
   }
 }

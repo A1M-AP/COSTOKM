@@ -1,14 +1,14 @@
 {
-  "riferimento": "2026-12-25",
-  "aggiornato": "2026-12-26",
+  "riferimento": "2026-12-26",
+  "aggiornato": "2026-12-27",
   "fonte": "Elaborazione costokm.it su open data MIMIT – Osservaprezzi carburanti (rete stradale; self per benzina e gasolio, servito per GPL e metano)",
   "regioni": {
     "Abruzzo": {
       "benzina": 1.874,
-      "diesel": 2.132,
+      "diesel": 2.131,
       "gpl": 0.839,
       "metano": 2.138,
-      "impianti": 551
+      "impianti": 550
     },
     "Basilicata": {
       "benzina": 1.892,
@@ -36,11 +36,11 @@
       "diesel": 2.126,
       "gpl": 0.841,
       "metano": 2.152,
-      "impianti": 1623
+      "impianti": 1622
     },
     "Friuli-Venezia Giulia": {
       "benzina": 1.873,
-      "diesel": 2.134,
+      "diesel": 2.133,
       "gpl": 0.844,
       "metano": 2.243,
       "impianti": 399
@@ -49,15 +49,15 @@
       "benzina": 1.869,
       "diesel": 2.125,
       "gpl": 0.822,
-      "metano": 2.234,
-      "impianti": 1806
+      "metano": 2.23,
+      "impianti": 1807
     },
     "Liguria": {
       "benzina": 1.865,
       "diesel": 2.129,
       "gpl": 0.896,
-      "metano": 2.162,
-      "impianti": 438
+      "metano": 2.147,
+      "impianti": 439
     },
     "Lombardia": {
       "benzina": 1.855,
@@ -85,13 +85,13 @@
       "diesel": 2.123,
       "gpl": 0.833,
       "metano": 2.086,
-      "impianti": 1552
+      "impianti": 1551
     },
     "Puglia": {
       "benzina": 1.872,
       "diesel": 2.118,
       "gpl": 0.811,
-      "metano": 2.122,
+      "metano": 2.12,
       "impianti": 1363
     },
     "Sardegna": {
@@ -106,14 +106,14 @@
       "diesel": 2.128,
       "gpl": 0.863,
       "metano": 2.236,
-      "impianti": 1593
+      "impianti": 1592
     },
     "Toscana": {
       "benzina": 1.871,
       "diesel": 2.128,
       "gpl": 0.842,
       "metano": 2.186,
-      "impianti": 1393
+      "impianti": 1392
     },
     "Trentino-Alto Adige": {
       "benzina": 1.874,
@@ -141,7 +141,7 @@
       "diesel": 2.118,
       "gpl": 0.852,
       "metano": 2.183,
-      "impianti": 1695
+      "impianti": 1694
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "_istruzioni": "I prezzi dei carburanti (benzina, diesel, gpl, metano) sono aggiornati automaticamente ogni giorno da .github/workflows/aggiorna-prezzi.yml (scripts/aggiorna-prezzi.mjs). Energia domestica (ARERA, trimestrale) e colonnine (Adiconsum–TariffEV, mensile) vanno aggiornati a mano: campi 'valore' (punto come separatore decimale), 'riferimento' e 'nota'. Valore null = il sito mostra DA AGGIORNARE CON DATI UFFICIALI.",
-  "ultimo_aggiornamento": "2026-12-31",
+  "ultimo_aggiornamento": "2027-01-01",
   "stato": "Aggiornato automaticamente",
   "fonte": "Carburanti: open data MIMIT – Osservaprezzi (aggiornamento automatico giornaliero); energia domestica: ARERA; colonnine: Osservatorio Adiconsum–TariffEV",
   "fonte_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
